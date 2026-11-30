@@ -1,4 +1,4 @@
-# Jugantar-Newspaper-Annotation-OCR-Pipeline
+# Jugantar-Newspaper-Annotation-OCR-Analysis
 
 This repository contains the guidelines and workflow for annotating layout elements and verifying Optical Character Recognition (OCR) outputs for the *Jugantar* newspaper using **Label Studio**. All annotated images, along with their respective bounding boxes and OCR results, will be submitted in separate intern-wise folders for **quality checks** necessary for data preparation.
 
