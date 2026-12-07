@@ -4,8 +4,7 @@ A data quality control (QC) and exploratory data analysis (EDA) workflow for lay
 ---
 ## Jugantar-Newspaper-Annotation-OCR-Analysis
 
-This repository also contains the guidelines and workflow for annotating layout elements and verifying Optical Character Recognition (OCR) outputs for the *Jugantar* newspaper using **Label Studio**. All annotated images, along with their respective bounding boxes and OCR results, is submitted in separate intern-wise folders for **quality checks** necessary for data preparation. See the [See the [Annotation tracker](data/tracker.csv)
-
+This repository also contains the guidelines and workflow for annotating layout elements and verifying Optical Character Recognition (OCR) outputs for the *Jugantar* newspaper using **Label Studio**. All annotated images, along with their respective bounding boxes and OCR results, is submitted in separate intern-wise folders for **quality checks** necessary for data preparation. See [Annotation tracker](/Annotation Tracker.xlsx)
 ## Prerequisites & Tools
 
 Before starting the annotation process, ensure you have the following set up:
